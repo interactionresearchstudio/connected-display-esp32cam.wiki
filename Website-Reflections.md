@@ -1,0 +1,1 @@
+I tend to keep my browser on grid mode to see the bigger picture -MS
